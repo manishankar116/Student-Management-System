@@ -18,7 +18,7 @@ function Login() {
     if (user) {
       setRole(user.role)
       setUsername(user.username)
-      const fromPath = location.state?.from?.pathname || '/dashboard'
+      const fromPath = location.state?.from?.pathname || '/attendance'
       navigate(fromPath, { replace: true })
     }
   }, [location.state, navigate])
@@ -62,7 +62,7 @@ function Login() {
       setLoginID('')
       setPassword('')
 
-      const fromPath = location.state?.from?.pathname || '/dashboard'
+      const fromPath = location.state?.from?.pathname || '/attendance'
       navigate(fromPath, { replace: true })
     } catch {
       setError('Unable to reach the server. Please check your network and try again.')
